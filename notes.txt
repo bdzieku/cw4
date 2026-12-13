@@ -1,0 +1,2 @@
+0. Program wyrzuci błąd "nie odczytano liczby"
+1.1. program się zapętli w nieskończoność
